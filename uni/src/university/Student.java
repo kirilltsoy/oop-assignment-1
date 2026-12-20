@@ -7,24 +7,27 @@ public class Student {
     private boolean enrolled;
     private static int studentCount = 0;
 
-public Student() {
+    public Student() {
     this.name = "Unknown";
     this.age = 18;
     this.gpa = 0.0;
     this.enrolled = true;
     studentCount++;
-}
+    }
 
-public Student(String name, int age, double gpa, boolean enrolled) {
+    public Student(String name, int age, double gpa, boolean enrolled) {
     this.name = name;
     this.age = age;
     this.gpa = gpa;
     this.enrolled = enrolled;
     studentCount++;
-}
+    }
+
+
     public String getName() {
         return name;
     }
+
 
     public void setName(String name) {
         this.name = name;
@@ -61,6 +64,7 @@ public Student(String name, int age, double gpa, boolean enrolled) {
     public void setEnrolled(boolean enrolled) {
         this.enrolled = enrolled;
     }
+
     public String getAcademicStatus() {
         if (!enrolled) {
             return "Expelled / Inactive";
